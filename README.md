@@ -1,4 +1,4 @@
-# 📌 Project Overview
+## 📌 Project Overview
 
 The Customer Behavior Analysis project focuses on understanding customer purchasing patterns, spending habits, preferences, and demographics using Microsoft Power BI.
 
